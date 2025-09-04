@@ -1,5 +1,6 @@
 import React from 'react';
-import photo from '/workspaces/MyApp-660710724/my-react-app/src/FB_IMG_1740023169969.jpg';
+import photo from './FB_IMG_1740023169969.jpg'; // อย่าใส่ / นำหน้า
+
 
 // Component ย่อยๆ
 const Avatar = () => (
